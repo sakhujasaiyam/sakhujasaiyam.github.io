@@ -3,7 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saiyam Sakhuja | Quantum Computing Professional</title>
+    <title>Saiyam Sakhuja | Quantum Computing Researcher, University of Calgary</title>
+    <meta name="description" content="Saiyam Sakhuja is a Ph.D. student at the University of Calgary working on Hamiltonian simulation algorithms for quantum chemistry, quantum machine learning for molecular property prediction, and neutral-atom quantum simulation.">
+    <meta name="author" content="Saiyam Sakhuja">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Saiyam Sakhuja | Quantum Computing Researcher">
+    <meta property="og:description" content="Ph.D. student at the University of Calgary: quantum algorithms for chemistry, quantum machine learning and neutral-atom quantum simulation.">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Saiyam Sakhuja",
+        "jobTitle": "Ph.D. Student in Transdisciplinary Research",
+        "affiliation": { "@type": "CollegeOrUniversity", "name": "University of Calgary" },
+        "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "National Institute of Technology Tiruchirappalli" },
+            { "@type": "CollegeOrUniversity", "name": "University of Delhi" }
+        ],
+        "knowsAbout": ["Quantum computing", "Hamiltonian simulation", "Quantum chemistry", "Quantum machine learning", "Neutral-atom quantum simulation"],
+        "sameAs": [
+            "https://linkedin.com/in/saiyam-sakhuja",
+            "https://github.com/sakhujasaiyam",
+            "https://scholar.google.com/citations?user=pqbR9WoAAAAJ&hl=en"
+        ]
+    }
+    </script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <style>
         :root {
@@ -67,7 +91,7 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 20px 0;
+            padding: 20px 24px;
         }
 
         .logo {
@@ -93,13 +117,14 @@
         }
 
         nav.desktop-nav ul li {
-            margin-left: 32px;
+            margin-left: 20px;
         }
 
         nav.desktop-nav ul li a {
             color: var(--text-primary);
             text-decoration: none;
-            font-size: 14px;
+            font-size: 13px;
+            white-space: nowrap;
             font-family: var(--font-mono);
             position: relative;
             transition: var(--transition);
@@ -110,11 +135,11 @@
         }
 
         nav.desktop-nav ul li a::before {
-            content: "0" counter(item) ".";
+            content: counter(item, decimal-leading-zero) ".";
             counter-increment: item;
             margin-right: 5px;
             color: var(--accent-color);
-            font-size: 14px;
+            font-size: 13px;
         }
 
         /* Mobile Navigation Toggle */
@@ -142,6 +167,7 @@
             transform: translateX(100%);
             transition: var(--transition);
             z-index: 99;
+            overflow-y: auto;
         }
 
         .mobile-nav.active {
@@ -156,7 +182,7 @@
         }
 
         .mobile-nav ul li {
-            margin: 20px 0;
+            margin: 12px 0;
         }
 
         .mobile-nav ul li a {
@@ -173,7 +199,7 @@
         }
 
         .mobile-nav ul li a::before {
-            content: "0" counter(item) ".";
+            content: counter(item, decimal-leading-zero) ".";
             counter-increment: item;
             margin-right: 5px;
             color: var(--accent-color);
@@ -203,7 +229,7 @@
 
         .section-title::before {
             counter-increment: section;
-            content: "0" counter(section) ".";
+            content: counter(section, decimal-leading-zero) ".";
             margin-right: 10px;
             color: var(--accent-color);
             font-family: var(--font-mono);
@@ -222,11 +248,11 @@
 
         /* Hero Section */
         .hero {
-            height: 100vh;
+            min-height: 100vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
-            padding-top: 200px;
+            padding-top: 140px;
         }
 
         .hero-content {
@@ -653,6 +679,96 @@
             margin-bottom: 5px;
         }
 
+        /* Sub-headings and entry lists (publications, awards, talks, service) */
+        .sub-heading {
+            font-family: var(--font-mono);
+            font-size: 18px;
+            font-weight: 400;
+            color: var(--accent-color);
+            margin: 50px 0 20px;
+        }
+
+        .section-title + .sub-heading {
+            margin-top: 0;
+        }
+
+        .entry-list {
+            list-style: none;
+        }
+
+        .entry {
+            display: flex;
+            justify-content: space-between;
+            gap: 24px;
+            padding: 16px 0;
+            border-bottom: 1px solid var(--secondary-color);
+        }
+
+        .entry-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .entry-detail {
+            color: var(--text-secondary);
+        }
+
+        .entry-date {
+            flex-shrink: 0;
+            font-family: var(--font-mono);
+            font-size: 14px;
+            line-height: 29px;
+            color: var(--accent-color);
+        }
+
+        .publication-venue {
+            font-style: italic;
+            color: var(--text-primary);
+            margin-bottom: 10px;
+        }
+
+        .publication-authors strong {
+            color: var(--text-primary);
+        }
+
+        .publication-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 20px;
+        }
+
+        .card-list {
+            list-style: none;
+            color: var(--text-secondary);
+        }
+
+        .card-list li {
+            position: relative;
+            padding-left: 22px;
+            margin-bottom: 10px;
+        }
+
+        .card-list li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: var(--accent-color);
+        }
+
+        .wide-card {
+            grid-column: 1 / -1;
+        }
+
+        .contact-text a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        .contact-text a:hover {
+            text-decoration: underline;
+        }
+
         /* Blog Section */
         .blog .section-description {
             max-width: 700px;
@@ -851,8 +967,19 @@
                 font-size: 50px;
             }
 
+            /* Keep long headings from pushing the page wider than the screen */
+            .container {
+                width: 100%;
+            }
+
+            .section-title {
+                font-size: 26px;
+                white-space: normal;
+            }
+
             .section-title::after {
-                width: 100px;
+                flex: 0 1 100px;
+                width: auto;
             }
 
             .about-content {
@@ -885,6 +1012,18 @@
                 left: 0;
             }
 
+            .hero .cta-button {
+                margin-bottom: 12px;
+            }
+
+            .entry {
+                flex-direction: column;
+                gap: 4px;
+            }
+        }
+
+        /* The menu has ten links, so switch to the mobile menu before they run out of room */
+        @media (max-width: 1199px) {
             /* Hide desktop nav and show mobile nav toggle on small screens */
             nav.desktop-nav {
                 display: none;
@@ -962,7 +1101,10 @@
                     <li><a href="#experience">Experience</a></li>
                     <li><a href="#publications">Publications</a></li>
                     <li><a href="#education">Education</a></li>
+                    <li><a href="#awards">Awards</a></li>
+                    <li><a href="#talks">Talks</a></li>
                     <li><a href="#projects">Projects</a></li>
+                    <li><a href="#service">Service</a></li>
                     <li><a href="#blog">Blogs</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
@@ -980,7 +1122,10 @@
             <li><a href="#experience">Experience</a></li>
             <li><a href="#publications">Publications</a></li>
             <li><a href="#education">Education</a></li>
+            <li><a href="#awards">Awards</a></li>
+            <li><a href="#talks">Talks</a></li>
             <li><a href="#projects">Projects</a></li>
+            <li><a href="#service">Service</a></li>
             <li><a href="#blog">Blogs</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
@@ -994,8 +1139,8 @@
                 <h1 class="hero-title">Saiyam Sakhuja.</h1>
                 <h2 class="hero-subtitle">I superpose quantum and computing.</h2>
                 <p class="hero-description">
-                    I'm a Quantum Application Engineer specializing in quantum algorithms, 
-                    machine learning, and their applications in weather forecasting and brain-wave analysis.
+                    I'm a Ph.D. student at the University of Calgary working on quantum algorithms and 
+                    quantum machine learning for chemistry.
                 </p>
                 <div>
                     <a href="#projects" class="cta-button">View My Work</a>
@@ -1012,7 +1157,13 @@
             <div class="about-content">
                 <div class="about-text">
                     <p>
-                        Hello! I'm Saiyam, a Quantum Application Engineer with a passion for developing 
+                        Hello! I'm a Ph.D. student in Transdisciplinary Research at the University of Calgary, 
+                        supervised by Dr. Viki Kumar Prasad. My research interests are Hamiltonian simulation algorithms 
+                        for quantum chemistry, quantum machine learning for molecular property prediction, neutral-atom 
+                        quantum simulation, and data-driven electronic structure methods.
+                    </p>
+                    <p>
+                        Before my Ph.D., I worked as a Quantum Application Engineer with a passion for developing 
                         quantum algorithms that tackle real-world challenges in weather forecasting, image processing, 
                         and neuroscience.
                     </p>
@@ -1022,20 +1173,25 @@
                         quantum computing applications.
                     </p>
                     <p>
-                        My work focuses on Quantum Machine Learning models, particularly QNNs, QLSTMs, and QGRUs, 
-                        as well as quantum techniques for data representation and analysis. I'm particularly interested in 
+                        I have also worked extensively on Quantum Machine Learning models, particularly QNNs, QLSTMs, and QGRUs, 
+                        as well as quantum techniques for data representation and analysis. I'm also interested in 
                         how quantum computing can enhance AI models for time-series forecasting and signal processing.
                     </p>
                     <p>Here are a few technologies I've been working with recently:</p>
                     <ul class="skills-list">
                         <li>Qiskit</li>
-                        <li>PennyLane</li>
-                        <li>Cirq</li>
+                        <!-- <li>PennyLane</li> -->
+                        <!-- <li>Cirq</li> -->
                         <li>PyTorch</li>
                         <li>Quantum Neural Networks</li>
-                        <li>QLSTMs/QGRUs</li>
-                        <li>Digital-Analog Quantum Computing</li>
-                        <li>Quantum Fourier Transform</li>
+                        <!-- <li>QLSTMs/QGRUs</li> -->
+                        <!-- <li>Digital-Analog Quantum Computing</li> -->
+                        <!-- <li>Quantum Fourier Transform</li> -->
+                        <li>Neutral-Atom Simulation</li>
+                        <li>Python</li>
+                        <li>Hamiltonian Simulation methods</li>
+                        <!-- <li>LaTeX</li> -->
+                        <!-- <li>Microsoft Office</li> -->
                     </ul>
                 </div>
                 <div class="profile-pic">
@@ -1052,47 +1208,61 @@
             <div class="timeline">
                 <div class="timeline-item left">
                     <div class="timeline-content">
-                        <p class="timeline-date">Sept. 2024 - Dec. 2025</p>
-                        <h3 class="timeline-title">Quantum Application Engineer</h3>
-                        <p class="timeline-subtitle">Centre for Development of Advanced Computing, Noida</p>
+                        <p class="timeline-date">May 2026 - Aug. 2026</p>
+                        <h3 class="timeline-title">Mitacs Accelerate Intern</h3>
+                        <p class="timeline-subtitle">Pasqal Inc., Calgary, Canada<br>Supervisors: Dr. Viki Kumar Prasad, Dr. Victor Drouin-Touchette</p>
                         <div class="timeline-description">
                             <ul>
-                                <li>Developed quantum algorithms for weather forecasting using QNNs, QLSTMs, and QGRUs</li>
-                                <li>Explored quantum techniques for image representation to enhance feature extraction</li>
-                                <li>Developed unitary and statevector simulator for FPGA-based acceleration</li>
+                                <li>Developed a novel regression-based quantum evolution kernel framework to incorporate chemical information into neutral-atom (Rydberg) simulations</li>
+                                <li>Benchmarked the framework on 11 molecular properties across four standard datasets, outperforming existing quantum evolution kernel methods on all properties</li>
                             </ul>
                         </div>
                     </div>
                 </div>
                 <div class="timeline-item right">
                     <div class="timeline-content">
-                        <p class="timeline-date">May 2024 - Aug. 2024</p>
-                        <h3 class="timeline-title">Research Intern</h3>
-                        <p class="timeline-subtitle">Naxon Labs, Uruguay</p>
+                        <p class="timeline-date">Sept. 2024 - Dec. 2025</p>
+                        <h3 class="timeline-title">Quantum Application Engineer</h3>
+                        <p class="timeline-subtitle">Centre for Development of Advanced Computing, Noida<br>Supervisor: Abhishek Tiwari, Scientist F</p>
                         <div class="timeline-description">
                             <ul>
-                                <li>Researched Digital-Analog Quantum Computing (DAQC) for Quantum Fourier Transform on brain-wave data</li>
-                                <li>Converted conventional quantum circuits into DAQC circuits to reduce circuit depth</li>
-                                <li>Applied DAQC techniques to neuroscientific data analysis</li>
+                                <li>Developed quantum algorithms for weather forecasting using QNNs, QLSTMs, and QGRUs, reducing trainable parameters by up to 84% for recurrent models compared with classical counterparts</li>
+                                <li>Explored quantum techniques for image representation to enhance feature extraction</li>
+                                <li>Benchmarked five quantum image representation methods using different image reconstruction metrics, assessing their suitability for hybrid quantum-classical applications</li>
+                                <!-- <li>Developed unitary and statevector simulator for FPGA-based acceleration</li> -->
                             </ul>
                         </div>
                     </div>
                 </div>
                 <div class="timeline-item left">
                     <div class="timeline-content">
-                        <p class="timeline-date">March 2024 - Aug. 2024</p>
-                        <h3 class="timeline-title">Project Associate</h3>
-                        <p class="timeline-subtitle">Centre for Development of Advanced Computing, Delhi</p>
+                        <p class="timeline-date">May 2024 - Aug. 2024</p>
+                        <h3 class="timeline-title">Research Intern</h3>
+                        <p class="timeline-subtitle">Naxon Labs, Uruguay (Remote)<br>Supervisor: Martín Machín, Managing Partner</p>
                         <div class="timeline-description">
                             <ul>
-                                <li>Focused on Quantum Machine Learning (QML) for EEG data analysis</li>
-                                <li>Applied Quantum Fourier Transform (QFT) and Quantum Haar Wavelet Transform (QHWT)</li>
-                                <li>Developed quantum models to classify focused versus unfocused cognitive states with 80% accuracy</li>
+                                <li>Explored Digital-Analog Quantum Computing (DAQC) for Quantum Fourier Transform on brain-wave data</li>
+                                <!-- <li>Converted conventional quantum circuits into DAQC circuits to reduce circuit depth, in collaboration with a multidisciplinary team</li> -->
+                                <li>Applied DAQC techniques to neuroscientific data analysis</li>
                             </ul>
                         </div>
                     </div>
                 </div>
                 <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <p class="timeline-date">March 2024 - Aug. 2024</p>
+                        <h3 class="timeline-title">Project Associate</h3>
+                        <p class="timeline-subtitle">Centre for Development of Advanced Computing, Delhi<br>Supervisor: Dr. Priyanka Jain, Scientist F</p>
+                        <div class="timeline-description">
+                            <ul>
+                                <li>Focused on Quantum Machine Learning (QML) for EEG data analysis, including signal preprocessing and quantum data encoding</li>
+                                <li>Applied Quantum Fourier Transform (QFT) and Quantum Haar Wavelet Transform (QHWT)</li>
+                                <li>Developed quantum models to classify focused versus unfocused cognitive states with 80% accuracy, comparable to classical models</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item left">
                     <div class="timeline-content">
                         <p class="timeline-date">Dec. 2023 - Aug. 2024</p>
                         <h3 class="timeline-title">Junior Quantum Data Analyst</h3>
@@ -1105,6 +1275,19 @@
                         </div>
                     </div>
                 </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <p class="timeline-date">Dec. 2022 - July 2023</p>
+                        <h3 class="timeline-title">Student Researcher</h3>
+                        <p class="timeline-subtitle">Flexible Materials Device Lab, National Institute of Technology Tiruchirappalli<br>Supervisor: Dr. Annapureddy Venkateswarlu</p>
+                        <div class="timeline-description">
+                            <ul>
+                                <li>Investigated the electrical and piezoelectric properties of antimony-modified, lead-free ceramics for energy harvesting and ultrasonic testing applications</li>
+                                <li>Contributed to the analysis of material performance, supporting a 280% improvement in energy-harvesting output compared with undoped ceramics</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -1113,46 +1296,113 @@
     <section id="publications">
         <div class="container">
             <h2 class="section-title">My Publications</h2>
+            <h3 class="sub-heading">Journal Publications</h3>
             <div class="publications-grid">
                 <div class="publication-card">
-                    <h3 class="publication-title">Quantum Image Representations based Quantum Neural Networks for Binary Classification</h3>
-                    <p class="publication-authors">Shivanshu Siyanwal, Saiyam Sakhuja</p>
+                    <h3 class="publication-title">Quantum Image Representation-based Quantum Neural Networks for Binary Classification</h3>
+                    <p class="publication-authors">Abhishek Tiwari, Shivanshu Siyanwal, <strong>Saiyam Sakhuja</strong>, Sachin Kumar, Pankaj Tyagi</p>
+                    <p class="publication-venue">The Journal of Supercomputing, 2026</p>
                     <p class="publication-description">
-                        We propose a comparative analysis of quantum image classification utilising a circularly-entangled quantum neural network (QNN) in conjunction with four quantum image representation (QIR) strategies.
+                        <!-- We propose a comparative analysis of quantum image classification utilising a circularly-entangled quantum neural network (QNN) in conjunction with four quantum image representation (QIR) strategies. -->
                     </p>
-                    <a href="https://doi.org/10.21203/rs.3.rs-7621070/v1" class="publication-link">View Publication</a>
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1007/s11227-026-08621-3" class="publication-link">View Publication</a>
+                        <a href="https://doi.org/10.21203/rs.3.rs-7621070/v1" class="publication-link">Preprint (Research Square)</a>
+                    </div>
                 </div>
                 <div class="publication-card">
-                    <h3 class="publication-title">Quantum-Assisted Machine Learning Models for Enhanced Weather Prediction</h3>
-                    <p class="publication-authors">Saiyam Sakhuja, Abhishek Tiwari</p>
-                    <p class="publication-description">
-                        Research on quantum machine learning approaches for weather prediction using advanced quantum neural networks and quantum recurrent neural networks.
-                    </p>
-                    <a href="https://arxiv.org/abs/2503.23408" class="publication-link">View Publication</a>
+                    <h3 class="publication-title">Lead-free Sb-modified potassium sodium niobate ceramics for enhanced energy harvesting and superior performance in piezoelectric transducers for ultrasonic inspection</h3>
+                    <p class="publication-authors">C Kaushiga*, <strong>Saiyam Sakhuja</strong>*, Routhu Devasaia, J Kaarthik, G Sradha, Salla Gangi Reddy, V Annapureddy (*equal authorship)</p>
+                    <p class="publication-venue">Applied Physics A, 2025</p>
+                    <!-- <p class="publication-description">
+                        Development of lead-free piezoelectric ceramics for ultrasonic inspection and energy harvesting applications.
+                    </p> -->
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1007/s00339-024-08234-8" class="publication-link">View Publication</a>
+                    </div>
+                </div>
+            </div>
+            <h3 class="sub-heading">Conference Publications</h3>
+            <div class="publications-grid">
+                <div class="publication-card">
+                    <h3 class="publication-title">Quantum Machine Learning Models for Enhanced Weather Prediction</h3>
+                    <p class="publication-authors">Abhishek Tiwari, Sachin Kumar, Pankaj Tyagi, Shivanshu Siyanwal, <strong>Saiyam Sakhuja</strong></p>
+                    <p class="publication-venue">5th International Conference on AI-ML-Systems, 2025</p>
+                    <!-- <p class="publication-description">
+                        Quantum machine learning models applied to weather prediction.
+                    </p> -->
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1109/AIMLSystems67835.2025.11330613" class="publication-link">View Publication</a>
+                    </div>
                 </div>
                 <div class="publication-card">
                     <h3 class="publication-title">Benchmarking Quantum Image Representations Algorithms for Hybrid-Quantum applications</h3>
-                    <p class="publication-authors">Saiyam Sakhuja, Abhishek Tiwari</p>
-                    <p class="publication-description">
+                    <p class="publication-authors">Abhishek Tiwari, <strong>Saiyam Sakhuja</strong>, Britant</p>
+                    <p class="publication-venue">IEEE 17th International Conference on Communication Systems and Networks (COMSNETS), 2025</p>
+                    <!-- <p class="publication-description">
                         Comprehensive benchmarking of quantum algorithms for image representation in hybrid quantum-classical applications.
-                    </p>
-                    <a href="https://doi.org/10.1109/COMSNETS63942.2025.10885744" class="publication-link">View Publication</a>
+                    </p> -->
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.1109/COMSNETS63942.2025.10885744" class="publication-link">View Publication</a>
+                    </div>
+                </div>
+            </div>
+            <h3 class="sub-heading">Preprints</h3>
+            <div class="publications-grid">
+                <div class="publication-card">
+                    <h3 class="publication-title">Quantum evolution kernel for molecular machine learning on programmable neutral-atom arrays</h3>
+                    <p class="publication-authors"><strong>Saiyam Sakhuja</strong>, Victor Drouin-Touchette, Viki Kumar Prasad</p>
+                    <p class="publication-venue">ChemRxiv, 2026 (under peer review)</p>
+                    <!-- <p class="publication-description">
+                        A quantum evolution kernel approach to molecular machine learning, designed for programmable neutral-atom arrays.
+                    </p> -->
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.26434/chemrxiv.15011111/v1" class="publication-link">View Preprint</a>
+                    </div>
+                </div>
+                <div class="publication-card">
+                    <h3 class="publication-title">A topology-aware quantum-classical framework for multi-target active debris removal using Gaussian boson sampling</h3>
+                    <p class="publication-authors">Komal Pandya, <strong>Saiyam Sakhuja</strong>, Nagaraj Kattaian</p>
+                    <p class="publication-venue">arXiv:2610.31824, 2026 (submitted)</p>
+                    <!-- <p class="publication-description">
+                        A hybrid quantum-classical framework that uses Gaussian boson sampling for multi-target removal of space debris.
+                    </p> -->
+                    <div class="publication-links">
+                        <a href="https://doi.org/10.48550/arXiv.2610.31824" class="publication-link">View Preprint</a>
+                    </div>
+                </div>
+                <div class="publication-card">
+                    <h3 class="publication-title">Quantum-Assisted Machine Learning Models for Enhanced Weather Prediction</h3>
+                    <p class="publication-authors"><strong>Saiyam Sakhuja</strong>, Shivanshu Siyanwal, Abhishek Tiwari, Britant, Savita Kashyap</p>
+                    <p class="publication-venue">arXiv:2503.23408, 2025</p>
+                    <!-- <p class="publication-description">
+                        Research on quantum machine learning approaches for weather prediction using advanced quantum neural networks and quantum recurrent neural networks.
+                    </p> -->
+                    <div class="publication-links">
+                        <a href="https://arxiv.org/abs/2503.23408" class="publication-link">View Preprint</a>
+                    </div>
                 </div>
                 <div class="publication-card">
                     <h3 class="publication-title">Quantum-Enhanced Secure Approval Voting Protocol</h3>
-                    <p class="publication-authors">Saiyam Sakhuja, Dr. Balakrishnan S.</p>
-                    <p class="publication-description">
+                    <p class="publication-authors"><strong>Saiyam Sakhuja</strong>, Dr. Balakrishnan S.</p>
+                    <p class="publication-venue">arXiv:2406.19730, 2024</p>
+                    <!-- <p class="publication-description">
                         Novel quantum protocol for secure electronic voting systems with enhanced privacy and security guarantees.
-                    </p>
-                    <a href="https://arxiv.org/abs/2406.19730" class="publication-link">View Publication</a>
+                    </p> -->
+                    <div class="publication-links">
+                        <a href="https://arxiv.org/abs/2406.19730" class="publication-link">View Preprint</a>
+                    </div>
                 </div>
+            </div>
+            <h3 class="sub-heading">Thesis</h3>
+            <div class="publications-grid">
                 <div class="publication-card">
-                    <h3 class="publication-title">Lead-free Sb-modified potassium sodium niobate ceramics for enhanced energy harvesting</h3>
-                    <p class="publication-authors">Saiyam Sakhuja, Dr. Annapureddy V.</p>
-                    <p class="publication-description">
-                        Development of lead-free piezoelectric ceramics for ultrasonic inspection and energy harvesting applications.
-                    </p>
-                    <a href="https://doi.org/10.1007/s00339-024-08234-8" class="publication-link">View Publication</a>
+                    <h3 class="publication-title">Improvement of electrical and energy harvesting properties of lead-free Sb-modified K<sub>0.5</sub>Na<sub>0.5</sub>NbO<sub>3</sub> ceramics</h3>
+                    <p class="publication-authors"><strong>Saiyam Sakhuja</strong></p>
+                    <p class="publication-venue">M.Sc. thesis, National Institute of Technology Tiruchirappalli, 2023</p>
+                    <!-- <p class="publication-description">
+                        Electrical and piezoelectric properties of antimony-modified, lead-free ceramics for energy harvesting.
+                    </p> -->
                 </div>
             </div>
         </div>
@@ -1165,10 +1415,18 @@
             <div class="edu-timeline">
                 <div class="edu-item">
                     <div class="edu-content">
-                        <h3 class="edu-degree">Ph.D. - Quantum Computing</h3>
+                        <h3 class="edu-degree">Ph.D. - Transdisciplinary Research (Quantum Computing)</h3>
                         <p class="edu-institute">University of Calgary</p>
-                        <p class="edu-date">2026 - </p>
-                        <!-- <p class="edu-grade">CGPA: 8.85/10.0 | Rank 3</p> -->
+                        <p class="edu-date">2026 - Present | Calgary, Canada</p>
+                        <p class="edu-grade">Supervisor: Dr. Viki Kumar Prasad</p>
+                    </div>
+                </div>
+                <div class="edu-item">
+                    <div class="edu-content">
+                        <h3 class="edu-degree">M.Sc. - Physics</h3>
+                        <p class="edu-institute">National Institute of Technology Tiruchirappalli</p>
+                        <p class="edu-date">2021 - 2023 | Tiruchirappalli, India</p>
+                        <p class="edu-grade">CGPA: 8.85/10.0 | Rank 3 of 26 | Supervisor: Dr. Annapureddy Venkateswarlu</p>
                         <!-- <p class="edu-description">
                             Key courses: Quantum Information Theory, Quantum Algorithms, Quantum Mechanics, 
                             Solid State Physics, Atomic and Molecular Physics
@@ -1177,26 +1435,277 @@
                 </div>
                 <div class="edu-item">
                     <div class="edu-content">
-                        <h3 class="edu-degree">M.Sc. - Physics</h3>
-                        <p class="edu-institute">National Institute of Technology Tiruchirappalli</p>
-                        <p class="edu-date">2021 - 2023</p>
-                        <p class="edu-grade">CGPA: 8.85/10.0 | Rank 3</p>
+                        <h3 class="edu-degree">B.Sc.(Hons.) - Physics</h3>
+                        <p class="edu-institute">University of Delhi</p>
+                        <p class="edu-date">2018 - 2021 | Delhi, India</p>
+                        <p class="edu-grade">CGPA: 8.14/10.0</p>
                         <p class="edu-description">
-                            Key courses: Quantum Information Theory, Quantum Algorithms, Quantum Mechanics, 
-                            Solid State Physics, Atomic and Molecular Physics
+                            Qualified Joint Admission Test for Masters (IIT-JAM) Physics with All India Rank 544
                         </p>
                     </div>
                 </div>
-                <div class="edu-item">
-                    <div class="edu-content">
-                        <h3 class="edu-degree">B.Sc.(Hons.) - Physics</h3>
-                        <p class="edu-institute">University of Delhi</p>
-                        <p class="edu-date">2018 - 2021</p>
-                        <p class="edu-grade">CGPA: 8.14/10.0</p>
-                        <p class="edu-description">
-                            Qualified Joint Entrance Test for Masters (IIT-JAM) Physics with All India Rank 544
-                        </p>
+            </div>
+        <!--
+            <h3 class="sub-heading">Certifications</h3>
+            <ul class="entry-list">
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">IBM Qiskit Fall Fest Mentor</p>
+                        <p class="entry-detail">IBM Quantum</p>
                     </div>
+                    <span class="entry-date">2026</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Quantum Technologies</p>
+                        <p class="entry-detail">Mitacs</p>
+                    </div>
+                    <span class="entry-date">2026</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Mitacs Innovation Leader</p>
+                        <p class="entry-detail">Mitacs</p>
+                    </div>
+                    <span class="entry-date">2026</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Advanced Proficiency in Quantum Algorithm Design</p>
+                        <p class="entry-detail">Classiq</p>
+                    </div>
+                    <span class="entry-date">2024</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">AI Essentials</p>
+                        <p class="entry-detail">Google</p>
+                    </div>
+                    <span class="entry-date">2024</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Womanium Quantum Machine Learning Challenge</p>
+                        <p class="entry-detail">PennyLane</p>
+                    </div>
+                    <span class="entry-date">2024</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">QBronze, QCobalt, QNickel workshops</p>
+                        <p class="entry-detail">QWorld</p>
+                    </div>
+                    <span class="entry-date">2024</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">IBM Quantum Challenge</p>
+                        <p class="entry-detail">IBM Quantum</p>
+                    </div>
+                    <span class="entry-date">2024</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Classiq Quest Bootcamp - Quantum Developer Certification</p>
+                        <p class="entry-detail">Classiq</p>
+                    </div>
+                    <span class="entry-date">2023</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Quantum Computing for Natural Sciences (with IBM Quantum)</p>
+                        <p class="entry-detail">openHPI</p>
+                    </div>
+                    <span class="entry-date">2023</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Supervised Machine Learning: Regression and Classification</p>
+                        <p class="entry-detail">Coursera</p>
+                    </div>
+                    <span class="entry-date">2023</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Quantum Excellence - Qiskit Global Summer School</p>
+                        <p class="entry-detail">IBM Quantum</p>
+                    </div>
+                    <span class="entry-date">2023</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Introduction to Quantum Computing: Quantum Algorithms and Qiskit</p>
+                        <p class="entry-detail">NPTEL</p>
+                    </div>
+                    <span class="entry-date">2022</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Python 3.4.3 Training</p>
+                        <p class="entry-detail">IIT Bombay</p>
+                    </div>
+                    <span class="entry-date">2020</span>
+                </li>
+            </ul>
+        -->
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <!-- <section id="awards">
+        <div class="container">
+            <h2 class="section-title">Honors &amp; Awards</h2>
+            <h3 class="sub-heading">Awards and Recognitions</h3>
+            <ul class="entry-list">
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Best Poster Award, 2nd International Quantum Horizons Symposium</p>
+                        <p class="entry-detail">Quantum Horizons Alberta | Out of 39 presenters | CAD 100</p>
+                    </div>
+                    <span class="entry-date">July 2026</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Selected Participant (declined), NYUAD Hackathon for Social Good (Quantum Computing &amp; UN SDGs)</p>
+                        <p class="entry-detail">New York University, Abu Dhabi</p>
+                    </div>
+                    <span class="entry-date">Feb. 2026</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Finalist, Womanium Quantum+AI Climate Simulation</p>
+                        <p class="entry-detail">Womanium | Among the 6 finalists out of 56 teams</p>
+                    </div>
+                    <span class="entry-date">2024</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Rank 3, M.Sc. Physics</p>
+                        <p class="entry-detail">National Institute of Technology Tiruchirappalli | Out of 26 students</p>
+                    </div>
+                    <span class="entry-date">2023</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">All India Rank 544, Joint Admission Test for Masters (IIT-JAM) Physics</p>
+                        <p class="entry-detail">Out of 14,298 candidates who appeared in Physics (top 3.8%)</p>
+                    </div>
+                    <span class="entry-date">2021</span>
+                </li>
+            </ul>
+            <h3 class="sub-heading">Scholarships and Grants</h3>
+            <ul class="entry-list">
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Professional Development Grant</p>
+                        <p class="entry-detail">Graduate Student Association, University of Calgary | CAD 600</p>
+                    </div>
+                    <span class="entry-date">Dec. 2026</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Graduate Student Travel Grant</p>
+                        <p class="entry-detail">Transdisciplinary Graduate Programs, University of Calgary | CAD 1,500</p>
+                    </div>
+                    <span class="entry-date">July 2026</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Mitacs-Accelerate Graduate Research Internship Program</p>
+                        <p class="entry-detail">University of Calgary | CAD 10,000</p>
+                    </div>
+                    <span class="entry-date">May 2026</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Simple Travel Award</p>
+                        <p class="entry-detail">Department of Chemistry, University of Calgary | CAD 1,500</p>
+                    </div>
+                    <span class="entry-date">March 2026</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">President's Doctoral Recruitment Scholarship in Transdisciplinary Research</p>
+                        <p class="entry-detail">University of Calgary | CAD 12,000 per year</p>
+                    </div>
+                    <span class="entry-date">2026</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">International Graduate Tuition Award</p>
+                        <p class="entry-detail">University of Calgary | CAD 3,060 per year</p>
+                    </div>
+                    <span class="entry-date">2026</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">CQA Masters Scholarship (offered; declined)</p>
+                        <p class="entry-detail">Catalonia Quantum Academy, Spain | Full tuition, Master in Quantum Science and Technologies, University of Barcelona</p>
+                    </div>
+                    <span class="entry-date">2025</span>
+                </li>
+            </ul>
+        </div>
+    </section> -->
+
+    <!-- Talks Section -->
+    <section id="talks">
+        <div class="container">
+            <h2 class="section-title">Talks &amp; Posters</h2>
+            <h3 class="sub-heading">Selected Seminars</h3>
+            <ul class="entry-list">
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">ChemQEK: Chemistry-aware quantum evolution kernel for molecular machine learning</p>
+                        <p class="entry-detail">Université de Sherbrooke, Sherbrooke, Canada | Hosted by Dr. Victor Drouin-Touchette</p>
+                    </div>
+                    <span class="entry-date">2026</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Quantum-derived molecular fingerprints using Hamiltonian simulation for data-driven coupled-cluster approach</p>
+                        <p class="entry-detail">McMaster University, Hamilton, Canada | Hosted by Dr. Rodrigo A. Vargas-Hernandez, Assistant Professor</p>
+                    </div>
+                    <span class="entry-date">2026</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Quantum Machine Learning: Theory and Applied Use Cases</p>
+                        <p class="entry-detail">Faculty Development Program (FDP), Chandigarh University, Punjab, India | Hosted by Dr. Gurmohan Singh, Scientist E, CDAC Mohali</p>
+                    </div>
+                    <span class="entry-date">2025</span>
+                </li>
+            </ul>
+            <h3 class="sub-heading">Poster Presentations</h3>
+            <div class="projects-grid" style="margin-top: 0;">
+                <div class="project-card wide-card">
+                    <h3 class="project-title">Quantum-derived molecular fingerprints using Hamiltonian simulation for data-driven coupled-cluster approach</h3>
+                    <ul class="card-list">
+                        <li>Machine Learning to Advance Quantum Technologies (ML4QT), University of Waterloo, Waterloo, Canada (2026)</li>
+                        <li>2nd International Quantum Horizons Symposium, Quantum Horizons Alberta, Banff, Canada (2026) <b>(Best Poster Award)</b></li>
+                        <li>Institute for Quantum Science and Technology, University of Calgary, Calgary, Canada (2026)</li>
+                        <li>Canadian Symposium on Theoretical and Computational Chemistry (CSTCC), University of Ottawa, Ottawa, Canada (2026)</li>
+                        <li>Workshop of the Canada-France Quantum Alliance (CAFQA), Quantum City, Calgary, Canada (2026)</li>
+                        <li>Canadian Workshop on Quantum Algorithms (CWQA), IVADO, Montreal, Canada (2026)</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-title">Multi-target space debris optimization and mission planning using Gaussian boson sampling</h3>
+                    <ul class="card-list">
+                        <li>Quantum Symposium, 5th International Conference on AI-ML-Systems, Bengaluru, India (2025)</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-title">Quantum inspired machine learning models for enhanced weather prediction</h3>
+                    <ul class="card-list">
+                        <li>Quantum Symposium, 5th International Conference on AI-ML-Systems, Bengaluru, India (2025)</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-title">Benchmarking quantum image representations algorithms for hybrid-quantum applications</h3>
+                    <ul class="card-list">
+                        <li>17th International Conference on Communication Systems and Networks (COMSNETS), Bengaluru, India (2025)</li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -1270,6 +1779,121 @@
         </div>
     </section>
 
+    <!-- Service Section -->
+    <section id="service">
+        <div class="container">
+            <h2 class="section-title">Service &amp; Mentoring</h2>
+            <h3 class="sub-heading">Leadership</h3>
+            <div class="projects-grid" style="margin-top: 0;">
+                <div class="project-card">
+                    <h3 class="project-title">Vice President (Communications)</h3>
+                    <p class="project-date">2026 - Present</p>
+                    <p class="publication-venue">Quantum Club, University of Calgary</p>
+                    <ul class="card-list">
+                        <li><strong>Quantum Bites (Nov. 2026):</strong> Co-hosted a hands-on lunch-and-learn workshop introducing quantum physics concepts to a general audience through DIY experiments and interactive demonstrations, in collaboration with the University of Calgary's Office of Development and Alumni, Graduate College and United Way of Calgary and Area</li>
+                        <li><strong>Qiskit Fall Fest 2026 (Oct. 2026):</strong> Hosted about 30 participants across beginner-to-advanced Qiskit workshops, a quantum trivia session, and a community meet-up</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-title">Executive</h3>
+                    <p class="project-date">2026 - Present</p>
+                    <p class="publication-venue">Graduate College, University of Calgary</p>
+                    <ul class="card-list">
+                        <li>Assist in coordinating and delivering events that support graduate students' academic and professional development and foster transdisciplinary engagement, including Quantum Bites and a 3MT preparation workshop</li>
+                    </ul>
+                </div>
+                <!-- <div class="project-card">
+                    <h3 class="project-title">President</h3>
+                    <p class="project-date">2022 - 2023</p>
+                    <p class="publication-venue">Quantum Community, National Institute of Technology Tiruchirappalli</p>
+                    <ul class="card-list">
+                        <li>Founded and led a student community to promote quantum computing on campus, organizing study sessions for 10-15 members</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-title">Class Representative</h3>
+                    <p class="project-date">2018 - 2021</p>
+                    <p class="publication-venue">Bhaskaracharya College of Applied Sciences, University of Delhi</p>
+                    <ul class="card-list">
+                        <li>Served as the liaison between students and faculty, communicating academic concerns and coordinating class activities</li>
+                    </ul>
+                </div> -->
+            </div>
+            <h3 class="sub-heading">Mentoring</h3>
+            <ul class="entry-list">
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Christopher Obinwa</p>
+                        <p class="entry-detail">Undergraduate Intern, University of Calgary, Canada</p>
+                    </div>
+                    <span class="entry-date">Oct. 2026 - Present</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Ivan Ricardo Sinsajoa Duque</p>
+                        <p class="entry-detail">Mitacs Graduate Research Intern, Universidad del Valle, Colombia</p>
+                    </div>
+                    <span class="entry-date">July 2026 - Sept. 2026</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Anas Benbaki</p>
+                        <p class="entry-detail">Mitacs Graduate Research Intern, ENSEIRB-MATMECA, France</p>
+                    </div>
+                    <span class="entry-date">May 2026 - Aug. 2026</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Rishabh Jha</p>
+                        <p class="entry-detail">Summer Intern, Guru Gobind Singh Indraprastha University, India</p>
+                    </div>
+                    <span class="entry-date">June 2025 - Aug. 2025</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Heena Rohilla</p>
+                        <p class="entry-detail">Summer Intern, University of Delhi, India</p>
+                    </div>
+                    <span class="entry-date">June 2025 - Aug. 2025</span>
+                </li>
+            </ul>
+            <!-- <h3 class="sub-heading">Peer Review</h3>
+            <ul class="entry-list">
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Transactions on Pattern Analysis and Machine Intelligence</p>
+                        <p class="entry-detail">Reviewer | IEEE</p>
+                    </div>
+                    <span class="entry-date">2026</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">International Journal of Modern Physics C</p>
+                        <p class="entry-detail">Reviewer | Special Issue on Quantum Algorithms and its Applications</p>
+                    </div>
+                    <span class="entry-date">2026</span>
+                </li>
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">Workshop on Quantum Computing and Machine Learning (QCML)</p>
+                        <p class="entry-detail">Reviewer | 11th International Conference on Pattern Recognition and Machine Intelligence (PReMI 2025), IIT Delhi</p>
+                    </div>
+                    <span class="entry-date">2025</span>
+                </li>
+            </ul>
+            <h3 class="sub-heading">Grant Writing</h3>
+            <ul class="entry-list">
+                <li class="entry">
+                    <div>
+                        <p class="entry-title">NSERC Alliance Quantum Grants: Advancing the Development and Adoption of Quantum Technologies in Canada</p>
+                        <p class="entry-detail">Assisted in proposal writing (Co-applicant: Dr. Viki Kumar Prasad) | Under review</p>
+                    </div>
+                    <span class="entry-date">2026</span>
+                </li>
+            </ul> -->
+        </div>
+    </section>
+
     <!-- Blog Section -->
     <section id="blog" class="blog">
         <div class="container">
@@ -1292,6 +1916,7 @@
                 <p class="contact-text">
                     I'm currently open to new opportunities in quantum computing research and application development. 
                     Whether you have a question or just want to say hi, I'll do my best to get back to you!
+                    You can also reach me at <a href="mailto:saiyam.sakhuja@ucalgary.ca">saiyam.sakhuja@ucalgary.ca</a>.
                 </p>
                 <a href="mailto:sakhujasaiyam@gmail.com" class="cta-button">Say Hello</a>
                 <div class="social-links">
@@ -1315,7 +1940,7 @@
     <!-- Footer -->
     <footer>
         <div class="container">
-            <p>Designed & Built by Saiyam Sakhuja | © 2025</p>
+            <p>Designed & Built by Saiyam Sakhuja | © 2026</p>
         </div>
     </footer>
 
